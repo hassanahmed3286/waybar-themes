@@ -853,3 +853,10 @@ git clone https://github.com/HANCORE-linux/waybar-themes.git /tmp/repo && cp -rf
 git clone https://github.com/HANCORE-linux/waybar-themes.git /tmp/repo && cp -rf /tmp/repo/config/V7.2b/. ~/.config/waybar && rm -rf /tmp/repo && omarchy-restart-waybar
 ```
 <img src="https://github.com/HANCORE-linux/waybar-themes/blob/main/config/V7.2b/screenshot-2026-06-15_13-20-11.png?raw=true" />
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/waybar-themes**](https://github.com/HANCORE-linux/waybar-themes), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the MIT License — see `LICENSE`. The full original commit history is kept.
